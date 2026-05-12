@@ -1,0 +1,10 @@
+services:
+  paper-agent-pro:
+    image: node:20
+    working_dir: /app
+    volumes:
+      - .:/app
+    ports:
+      - "5173:5173"
+      - "8787:8787"
+    command: bash -lc "npm install && cp -n .env.example .env && npm run dev"

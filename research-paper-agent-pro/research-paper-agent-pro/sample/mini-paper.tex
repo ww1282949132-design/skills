@@ -1,0 +1,16 @@
+\title{DSI-Net: Dual Stream Interaction Network for Coal-Gangue Impact Sound Separation}
+\begin{abstract}
+Industrial acoustic recognition is affected by mixed impact sounds and background noise. This paper proposes a dual stream network to improve separation quality. The model combines time and frequency features. Experiments show that the proposed method has better results than baseline models.
+\end{abstract}
+
+\section{Introduction}
+Coal and gangue separation is important for intelligent mining. Existing source separation models are general purpose and may not fit industrial impact sounds. However, the computational cost and downstream recognition value are not fully analyzed.
+
+\section{Method}
+The proposed DSI-Net contains time branch, frequency branch and adaptive bidirectional dynamic fusion module. Given input mixture x, the network estimates target source y. The loss function is SI-SDR loss and L1 loss.
+
+\section{Experiments}
+The dataset includes mixed impact sounds under S1, S2 and S3 scenes. Table 4 reports PSNR and SSIM. The proposed model achieves best scores. Table 9 reports repeated experiment stability.
+
+\section{Conclusion}
+The proposed method improves source separation and provides cleaner acoustic inputs for coal-gangue recognition.
